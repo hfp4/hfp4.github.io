@@ -1,7 +1,7 @@
 # Homotopy
 
 <p style="text-align: center">
-Colin Phillips
+Holly Phillips
 </p>
 
 
@@ -14,7 +14,7 @@ Homotopy is a concept from Topology
 
 # Topology
 <p style="text-align: center">
-Colin Phillips
+Holly Phillips
 </p>
 
 
@@ -66,7 +66,7 @@ $$V - E + F$$
 # Homotopy
 
 <p style="text-align: center">
-Colin Phillips
+Holly Phillips
 </p>
 
 
